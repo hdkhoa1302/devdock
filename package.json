@@ -1,0 +1,21 @@
+{
+  "private": true,
+  "name": "devdock",
+  "scripts": {
+    "assets": "node build/assets.cjs",
+    "test": "node tests/smoke.cjs"
+  },
+  "devDependencies": {
+    "@fontsource-variable/inter": "5.3.2",
+    "@fontsource/jetbrains-mono": "5.3.1",
+    "diff": "9.0.0",
+    "esbuild": "0.28.2",
+    "fflate": "0.8.4",
+    "highlight.js": "11.13.0",
+    "lucide-static": "1.91.0",
+    "playwright": "1.66.0",
+    "shell-quote": "1.12.0",
+    "sql-formatter": "15.10.1",
+    "xml-formatter": "3.7.1"
+  }
+}

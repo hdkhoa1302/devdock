@@ -1,0 +1,24 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>devdock</groupId><artifactId>regex</artifactId><version>1.0</version>
+  <properties>
+    <maven.compiler.source>17</maven.compiler.source><maven.compiler.target>17</maven.compiler.target>
+    <teavm.version>0.12.3</teavm.version>
+  </properties>
+  <dependencies>
+    <dependency><groupId>org.teavm</groupId><artifactId>teavm-classlib</artifactId><version>${teavm.version}</version></dependency>
+    <dependency><groupId>org.teavm</groupId><artifactId>teavm-jso-apis</artifactId><version>${teavm.version}</version></dependency>
+  </dependencies>
+  <build><plugins>
+    <plugin>
+      <groupId>org.teavm</groupId><artifactId>teavm-maven-plugin</artifactId><version>${teavm.version}</version>
+      <configuration>
+        <mainClass>Regex</mainClass><targetType>JAVASCRIPT</targetType>
+        <targetDirectory>${project.basedir}/../../assets</targetDirectory>
+        <targetFileName>pattern.js</targetFileName>
+        <obfuscated>true</obfuscated>
+      </configuration>
+      <executions><execution><goals><goal>compile</goal></goals><phase>package</phase></execution></executions>
+    </plugin>
+  </plugins></build>
+</project>

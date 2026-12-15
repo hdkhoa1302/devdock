@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#141619" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; connect-src 'self'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'; style-src 'self' 'unsafe-inline'"
+    />
+    <meta name="referrer" content="no-referrer" />
+    <title>DevDock</title>
+    <link rel="icon" href="./icon.svg" />
+    <link rel="manifest" href="./manifest.json" />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body spellcheck="false">
+    <aside id="sidebar">
+      <div class="brand">
+        <img src="./icon.svg" width="31" alt="" />DevDock<button
+          data-action="toggle"
+          data-icon="panel-left"
+          title="Hide sidebar"
+        ></button>
+      </div>
+      <button class="search" data-action="search" data-icon="search">
+        Search<kbd>Ctrl K</kbd>
+      </button>
+      <nav id="nav"></nav>
+      <div class="section">
+        Notes<button
+          data-action="folder"
+          data-icon="folder-plus"
+          title="New folder"
+        ></button
+        ><button data-action="new" data-icon="plus" title="New note"></button>
+      </div>
+      <div id="tree"></div>
+      <div class="bottom">
+        <button data-action="disk" id="disk"></button
+        ><button data-action="settings" data-icon="settings">Settings</button>
+      </div>
+    </aside>
+    <div id="scrim" data-action="toggle"></div>
+    <main>
+      <header>
+        <button
+          id="expand"
+          data-action="toggle"
+          data-icon="panel-left"
+          title="Show sidebar"
+        ></button>
+        <div id="crumb"></div>
+        <small id="status"></small
+        ><button data-action="theme" title="Switch theme" id="theme"></button>
+        <button class="quick" data-action="drawer" data-icon="zap">
+          Quick tools<kbd>Ctrl J</kbd>
+        </button>
+        <button
+          id="more"
+          data-action="more"
+          data-icon="ellipsis"
+          title="Note options"
+        ></button>
+      </header>
+      <div id="scroll"><article id="view"></article></div>
+    </main>
+    <aside id="drawer" hidden></aside>
+    <dialog></dialog>
+    <div id="slash" hidden></div>
+    <div id="toast" hidden role="status"></div>
+    <script src="assets/vendor.js"></script>
+    <script src="assets/icons.js"></script>
+    <script src="core/registry.js"></script>
+    <script src="core/storage.js"></script>
+    <script src="core/fs-sync.js"></script>
+    <script src="core/markdown.js"></script>
+    <script src="core/zip.js"></script>
+    <script src="core/mermaid-mini.js"></script>
+    <script src="editor/block-editor.js"></script>
+    <script src="tools/payload.js"></script>
+    <script src="tools/crypto.js"></script>
+    <script src="tools/curl.js"></script>
+    <script src="tools/binder.js"></script>
+    <script src="tools/in.js"></script>
+    <script src="tools/time.js"></script>
+    <script src="tools/regex.js"></script>
+    <script src="core/starter.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>

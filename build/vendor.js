@@ -1,0 +1,13 @@
+import { format } from "sql-formatter";
+import { zipSync, strToU8 } from "fflate";
+import { diffLines } from "diff";
+import { parse } from "shell-quote";
+import xml from "xml-formatter";
+import hl from "highlight.js/lib/core";
+hl.registerLanguage("java", require("highlight.js/lib/languages/java"));
+hl.registerLanguage("sql", require("highlight.js/lib/languages/sql"));
+hl.registerLanguage("xml", require("highlight.js/lib/languages/xml"));
+hl.registerLanguage("json", require("highlight.js/lib/languages/json"));
+hl.registerLanguage("yaml", require("highlight.js/lib/languages/yaml"));
+hl.registerLanguage("bash", require("highlight.js/lib/languages/bash"));
+window.lib = { format, zipSync, strToU8, diffLines, parse, xml, hl };

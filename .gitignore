@@ -1,0 +1,6 @@
+node_modules/
+build/regex/target/
+_site/
+.env*
+*.zip
+.DS_Store
